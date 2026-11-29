@@ -1,0 +1,21 @@
+{
+ "randomized": {
+  "hybrid (Theorem 2)": {
+   "checked": 400,
+   "outside_condition": 97,
+   "shared_family_across_components": 26,
+   "two_or_more_rooted_components": 96,
+   "overlapping_units": 107,
+   "nontrivial": 239
+  },
+  "pure unit loss (Theorem 3)": {
+   "checked": 400,
+   "outside_condition": 177,
+   "shared_family_across_components": 42,
+   "two_or_more_rooted_components": 190,
+   "overlapping_units": 204,
+   "nontrivial": 241
+  }
+ },
+ "typed_reduction": 160
+}
