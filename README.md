@@ -1,6 +1,6 @@
 # Reproducibility package: The Complexity of Query-Answer Survival under Correlated Data Loss
 
-Saurabh Choudhary, Sachin Malhotra, Midhunchakkaravarthy Janarthanan
+Saurabh Choudhary, Sachin Malhotra
 
 This package reproduces every empirical result of the paper: data generation, all experiments,
 Tables 3–11, Figures 1–2, and the extended Tables S1–S9 of the supplementary document. It also checks the
@@ -107,7 +107,7 @@ probability q²); column `units_ignored` is the unit-free model (every fact reta
 
 If you use this code, please cite the paper:
 
-> Choudhary, S., Malhotra, S., & Janarthanan, M. *The Complexity of Query-Answer Survival under Correlated Data Loss.* [Journal, year, DOI to be added after publication.]
+> Choudhary, S., & Malhotra, S. *The Complexity of Query-Answer Survival under Correlated Data Loss.* [Journal, year, DOI to be added after publication.]
 
 ## Contact
 
