@@ -80,9 +80,9 @@ two-core machine, and S4 about one minute more.
 | `crossing_extended.csv` | Crossing study for families A and B | Table B6 |
 | `tpch_sf001_per_theta.csv`, `tpch_sf01_per_theta.csv` | Q1 mean survival at 19 severities | Table B1, Section B.3 |
 | `tpch_sf001_per_nation.csv`, `tpch_sf01_per_nation.csv` | Q1 per-nation results | extended results (not in the article) |
-| `q2_sf001_per_theta.csv`, `q2_sf01_per_theta.csv`, `q2_sf1_per_theta.csv` | Q2 mean survival at 19 severities | Table B2, Fig. S2(a) |
-| `dense_per_theta.csv` | Dense-sharing bound quality | Table B3, Fig. S2(b) |
-| `figure1.png`, `figure1.pdf`, `figure2.png`, `figure2.pdf` | Figs. S1 and S2 (300 dpi PNG and vector PDF) | Figs. S1–S2 |
+| `q2_sf001_per_theta.csv`, `q2_sf01_per_theta.csv`, `q2_sf1_per_theta.csv` | Q2 mean survival at 19 severities | Table B2, Fig. S1(a) |
+| `dense_per_theta.csv` | Dense-sharing bound quality | Table B3, Fig. S1(b) |
+| `figure1.png`, `figure1.pdf`, `figure2.png`, `figure2.pdf` | Fig. S2 (`figure1`) and Fig. S1 (`figure2`), 300 dpi PNG and vector PDF | Figs. S1–S2 |
 | `results.json` | All summary statistics, maximum errors and running times | Tables B1–B2 |
 | `theory_checks.json` | Numbers of instances checked exactly (notebook S4, Part A) | Theorems 2, 3, 7 |
 | `ext_results.json`, `table10_q2_shared.csv`, `table11_protection.csv` | Results of notebook S4, Parts B and C | Tables B4–B5 |
