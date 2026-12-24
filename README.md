@@ -113,4 +113,4 @@ If you use this code, please cite the paper:
 
 ## Contact
 
-Saurabh Choudhary (corresponding author). Repository: https://github.com/saurabh-chy/answer_survival_reproducibility_package
+Corresponding author: Sachin Malhotra (sachin.malhotra@kiet.edu). Code maintained by Saurabh Choudhary. Repository: https://github.com/saurabh-chy/answer_survival_reproducibility_package
